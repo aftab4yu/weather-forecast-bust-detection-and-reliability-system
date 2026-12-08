@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.presentation-build/
+presentations/.title-revision/
+.DS_Store
+Thumbs.db
